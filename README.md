@@ -1,4 +1,4 @@
-Proje Adı: Noterde.com
+Proje Adı: RANDEVU PROGRAMI
 
 Lütfen projeyi Visual Studio üzerinden çalıştırınız.
 Hastaneler için doktor kayıt v hasta kayıt programıdır.
